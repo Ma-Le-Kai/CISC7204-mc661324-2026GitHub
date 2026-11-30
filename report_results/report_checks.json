@@ -1,0 +1,152 @@
+{
+  "seed": 661324,
+  "resamples": 10000,
+  "bootstrap_assumption": "Independent paired rows; not dependence-adjusted or causal",
+  "validation": {
+    "rows": 25,
+    "years": "2000-2024",
+    "core_missing": 0,
+    "derived_columns": "recomputed and matched",
+    "extracts": {
+      "arrivals_un_tourism_owid_2000_2024.csv": "25 years matched",
+      "gdp_per_capita_world_bank_2000_2024.csv": "25 years matched"
+    }
+  },
+  "correlations": {
+    "full_levels": {
+      "n": 25,
+      "pearson": 0.8190041683454068,
+      "spearman": 0.8338461538461539,
+      "iid_percentile95": [
+        0.7099075870965812,
+        0.906527363036678
+      ]
+    },
+    "pre_levels": {
+      "n": 20,
+      "pearson": 0.8108428854748883,
+      "spearman": 0.819548872180451,
+      "iid_percentile95": [
+        0.6452599947738835,
+        0.9192498853181802
+      ]
+    },
+    "full_growth": {
+      "n": 24,
+      "pearson": 0.7950408819617802,
+      "spearman": 0.7513043478260868,
+      "iid_percentile95": [
+        0.6289004012196105,
+        0.9549847750837344
+      ]
+    },
+    "pre_growth": {
+      "n": 19,
+      "pearson": 0.5585248596947437,
+      "spearman": 0.5666666666666667,
+      "iid_percentile95": [
+        0.28622089189541,
+        0.7758074067031219
+      ]
+    }
+  },
+  "sensitivity": {
+    "exclude_2020_2022_levels": {
+      "n": 22,
+      "pearson": 0.7779441053717455,
+      "spearman": 0.7820440429136083,
+      "iid_percentile95": [
+        0.5822720862440426,
+        0.8975675215072725
+      ]
+    },
+    "exclude_2020_2022_growth": {
+      "n": 21,
+      "pearson": 0.8503164940053449,
+      "spearman": 0.638961038961039,
+      "iid_percentile95": [
+        0.36356235951222343,
+        0.9665148527991456
+      ]
+    },
+    "drop_2020_levels": {
+      "n": 24,
+      "pearson": 0.803792475853047,
+      "spearman": 0.8191304347826085,
+      "iid_percentile95": [
+        0.6825250325483609,
+        0.900055154775888
+      ]
+    },
+    "drop_2020_growth": {
+      "n": 23,
+      "pearson": 0.8320150399660112,
+      "spearman": 0.717391304347826,
+      "iid_percentile95": [
+        0.5368275053194778,
+        0.9499928639272525
+      ]
+    },
+    "drop_2023_levels": {
+      "n": 24,
+      "pearson": 0.8280327543032261,
+      "spearman": 0.8391304347826085,
+      "iid_percentile95": [
+        0.7309071692517253,
+        0.9113799899290549
+      ]
+    },
+    "drop_2023_growth": {
+      "n": 23,
+      "pearson": 0.8746288565626189,
+      "spearman": 0.717391304347826,
+      "iid_percentile95": [
+        0.5280355591455469,
+        0.9654753150154433
+      ]
+    },
+    "full_first_difference": {
+      "n": 24,
+      "pearson": 0.8554603670390576,
+      "spearman": 0.7582608695652173,
+      "iid_percentile95": [
+        0.4525292859528973,
+        0.9662312662765947
+      ]
+    },
+    "pre_first_difference": {
+      "n": 19,
+      "pearson": 0.45532209359828124,
+      "spearman": 0.6684210526315789,
+      "iid_percentile95": [
+        0.2914982992029276,
+        0.7283687348418799
+      ]
+    }
+  },
+  "log_slope": 0.5358679118481271,
+  "log_slope_iid95": [
+    0.4349182502386047,
+    0.7694316917365189
+  ],
+  "ten_pct_association": 5.240041764040559,
+  "recovery": [
+    {
+      "year": 2023,
+      "arrivals_pct": 76.35500992862127,
+      "gdp_pct": 78.54038574671746
+    },
+    {
+      "year": 2024,
+      "arrivals_pct": 86.10405195083992,
+      "gdp_pct": 83.69445057015572
+    }
+  ],
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  }
+}
